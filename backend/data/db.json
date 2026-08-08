@@ -1,0 +1,172 @@
+{
+  "users": [
+    {
+      "_id": "admin999x",
+      "createdAt": "2026-07-29T15:00:00.000Z",
+      "updatedAt": "2026-07-29T15:00:00.000Z",
+      "name": "Admin Moderator",
+      "email": "admin@univ.edu",
+      "password": "$2a$10$64y8a4AKwy8FbgVKLT3Rh.7Odbh6yO5O/n/v5UInAD7WT4bAIZznu",
+      "major": "Administration",
+      "gradYear": "Staff",
+      "bio": "System Administrator and Moderator for StudySync platform.",
+      "interests": [
+        "Moderation",
+        "System Admin",
+        "Community Management"
+      ],
+      "role": "admin",
+      "status": "active"
+    },
+    {
+      "_id": "07gthpigx",
+      "createdAt": "2026-07-17T07:19:28.515Z",
+      "updatedAt": "2026-08-08T15:42:10.661Z",
+      "name": "Alice Cooper",
+      "email": "alice@univ.edu",
+      "password": "$2a$10$Q5rp5E5zaylupIx7C0ROmO4R7fBVVaTvTZGmeNvJ9Ezu1iEtc1EjG",
+      "major": "Computer Science",
+      "gradYear": "2027",
+      "bio": "Loves coding in JavaScript & React. Looking for study partners to tackle algorithms.",
+      "interests": [
+        "Coding",
+        "Algorithms",
+        "Web Dev"
+      ],
+      "role": "student",
+      "status": "active"
+    },
+    {
+      "_id": "omuk2pcm2",
+      "createdAt": "2026-07-17T07:19:28.518Z",
+      "updatedAt": "2026-08-08T15:42:21.649Z",
+      "name": "Charlie Brown",
+      "email": "charlie@univ.edu",
+      "password": "$2a$10$64y8a4AKwy8FbgVKLT3Rh.7Odbh6yO5O/n/v5UInAD7WT4bAIZznu",
+      "major": "Chemistry",
+      "gradYear": "2028",
+      "bio": "Pre-med student striving to survive Organic Chem. Let's practice functional groups together.",
+      "interests": [
+        "Organic Chemistry",
+        "Biology",
+        "Medicine"
+      ],
+      "role": "student",
+      "status": "suspended"
+    },
+    {
+      "_id": "qem3f7596",
+      "createdAt": "2026-08-01T14:24:28.731Z",
+      "updatedAt": "2026-08-01T14:24:28.731Z",
+      "role": "student",
+      "status": "active",
+      "name": "avanthika ms",
+      "email": "avanthikams3@gmail.com",
+      "password": "$2a$10$ake6VWTu8suT7q339M3vxO7psixhTvT.uqhVHRRlb9dxO/LPWbAMy",
+      "major": "EEE",
+      "gradYear": "2029",
+      "bio": "READY TO LEARN MORE",
+      "interests": [
+        "CALCULUS"
+      ]
+    },
+    {
+      "_id": "gp05t1h3o",
+      "createdAt": "2026-08-01T14:33:08.380Z",
+      "updatedAt": "2026-08-01T14:33:08.380Z",
+      "role": "student",
+      "status": "active",
+      "name": "Joseph john TS",
+      "email": "josephjohnts6@gmail.com",
+      "password": "$2a$10$s0xtg/SfTUuMR/6qr0Jht.yjCfXzSB1MxVPlN8rUmXdUnAUO9MPeS",
+      "major": "",
+      "gradYear": "2028",
+      "bio": "",
+      "interests": [
+        "coding"
+      ]
+    },
+    {
+      "_id": "gmdu6hfki",
+      "createdAt": "2026-08-08T15:44:08.004Z",
+      "updatedAt": "2026-08-08T15:44:08.004Z",
+      "role": "student",
+      "status": "active",
+      "name": "alan josh",
+      "email": "alanjosh2@gmail.com",
+      "password": "$2a$10$NOuq66BAUKIaqSfHJGeYSuB72FzFBWuGAzvvdu0Y5RxUdCM2.ezrW",
+      "major": "ECE",
+      "gradYear": "2029",
+      "bio": "",
+      "interests": [
+        "electrical"
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "_id": "8ubxhlucd",
+      "createdAt": "2026-07-17T07:19:28.521Z",
+      "updatedAt": "2026-07-29T10:15:33.672Z",
+      "subject": "Chemistry",
+      "topic": "CHEM 301 - Organic Chemistry Mechanisms",
+      "description": "Memorizing electrophilic addition mechanisms and preparing for mid-term exams. Flashcards provided!",
+      "creator": "omuk2pcm2",
+      "members": [
+        "omuk2pcm2",
+        "07gthpigx",
+        "admin999x"
+      ],
+      "maxMembers": 6,
+      "meetingType": "Hybrid",
+      "location": "Chemistry Building Room 102 / Teams Link",
+      "schedule": "Mondays at 2:00 PM"
+    },
+    {
+      "_id": "asa5lyzbw",
+      "createdAt": "2026-08-01T14:29:33.675Z",
+      "updatedAt": "2026-08-08T15:49:41.329Z",
+      "subject": "Physics for Electrical Science",
+      "topic": "Electrical Conductivity And Super Conductivity",
+      "description": "Preparation Needed for S2 Series Exam",
+      "creator": "qem3f7596",
+      "members": [
+        "qem3f7596",
+        "gmdu6hfki"
+      ],
+      "maxMembers": 5,
+      "meetingType": "Online",
+      "location": "",
+      "schedule": "Saturday 09 08 2026"
+    }
+  ],
+  "messages": [
+    {
+      "_id": "9vay938d8",
+      "createdAt": "2026-07-17T07:19:28.522Z",
+      "updatedAt": "2026-07-17T07:19:28.522Z",
+      "group": "vajpl6ouu",
+      "sender": "07gthpigx",
+      "senderName": "Alice Cooper",
+      "content": "Hey Bob! Thanks for joining. Let's review scope chain this week."
+    },
+    {
+      "_id": "yzu31csdy",
+      "createdAt": "2026-07-17T07:19:28.524Z",
+      "updatedAt": "2026-07-17T07:19:28.524Z",
+      "group": "vajpl6ouu",
+      "sender": "3kcr1n91j",
+      "senderName": "Bob Ross",
+      "content": "Sounds good! I struggle with closures, so that would be really helpful."
+    },
+    {
+      "_id": "hvniohn2v",
+      "createdAt": "2026-07-29T10:15:39.000Z",
+      "updatedAt": "2026-07-29T10:15:39.000Z",
+      "group": "8ubxhlucd",
+      "sender": "admin999x",
+      "senderName": "Admin Moderator",
+      "content": "hi"
+    }
+  ]
+}
